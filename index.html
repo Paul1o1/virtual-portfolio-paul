@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paulos Nigussie | Virtual Assistant & Administrative Support Specialist</title>
+  <meta name="description" content="Paulos Nigussie — Detail-oriented Virtual Assistant with experience supporting U.S. and Canadian businesses in customer service, sales, CRM management, and administrative support." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- AOS Animate on Scroll -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ CURSOR ══ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ══ CANVAS PARTICLES ══ -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ══ NAV ══ -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <div class="nav__logo">
+      <span class="logo-bracket">[</span>PN<span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav__links" role="list">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#process" class="nav-link">Process</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn--nav">Hire Me</a>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ══ MOBILE MENU ══ -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+    <ul role="list">
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#process" class="mobile-link">Process</a></li>
+      <li><a href="#portfolio" class="mobile-link">Portfolio</a></li>
+      <li><a href="#experience" class="mobile-link">Experience</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ══════════════════════════════════
+       HERO
+  ══════════════════════════════════ -->
+  <section class="hero" id="home" aria-labelledby="hero-heading">
+    <!-- Grid overlay -->
+    <div class="hero__grid" aria-hidden="true"></div>
+
+    <!-- Glowing orbs -->
+    <div class="orb orb--1" aria-hidden="true"></div>
+    <div class="orb orb--2" aria-hidden="true"></div>
+    <div class="orb orb--3" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <div class="hero__badge" data-aos="fade-down" data-aos-delay="100">
+        <span class="badge-dot"></span>
+        Available for new opportunities
+      </div>
+
+      <h1 class="hero__name" id="hero-heading" data-aos="fade-up" data-aos-delay="200">
+        Paulos <span class="highlight">Nigussie</span>
+      </h1>
+
+      <div class="hero__role" data-aos="fade-up" data-aos-delay="350">
+        <span class="role-prefix">// &nbsp;</span>
+        <span id="typed-text"></span>
+      </div>
+
+      <p class="hero__desc" data-aos="fade-up" data-aos-delay="500">
+        Detail-oriented Virtual Assistant with experience supporting U.S. and Canadian businesses
+        in customer service, sales, lead generation, and administrative support — delivering
+        precision and professionalism in fast-paced remote environments.
+      </p>
+
+      <div class="hero__ctas" data-aos="fade-up" data-aos-delay="650">
+        <a href="#contact" class="btn btn--primary" id="hero-cta">
+          <span>Get In Touch</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#experience" class="btn btn--ghost">View My Work</a>
+      </div>
+
+      <!-- Stats strip -->
+      <div class="hero__stats" data-aos="fade-up" data-aos-delay="800">
+        <div class="stat">
+          <span class="stat__num" data-count="5">0</span><span class="stat__unit">+</span>
+          <span class="stat__label">Years Experience</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__num" data-count="50">0</span><span class="stat__unit">+</span>
+          <span class="stat__label">Clients Supported</span>
+        </div>
+        <div class="stat__divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat__num" data-count="98">0</span><span class="stat__unit">%</span>
+          <span class="stat__label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-label="Scroll down">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       ABOUT
+  ══════════════════════════════════ -->
+  <section class="section about" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section__label" data-aos="fade-right">01 — About</div>
+      <h2 class="section__title" id="about-heading" data-aos="fade-up">Who I Am</h2>
+
+      <div class="about__grid">
+        <div class="about__text" data-aos="fade-right" data-aos-delay="100">
+          <p>
+            I'm a <strong>detail-oriented Virtual Assistant</strong> with experience supporting U.S. and Canadian
+            businesses in customer service, sales, lead generation, and administrative support.
+            Skilled in managing client communications, scheduling appointments, and CRM systems.
+          </p>
+          <p>
+            With a <strong>Bachelor of Marketing Management</strong> from Unity University and a
+            <strong>Virtual Assistance certification from ALX ehub</strong>, I bring a strong communicator's
+            mindset and proven ability to work remotely in fast-paced international environments
+            with precision and professionalism.
+          </p>
+
+          <div class="trait-chips">
+            <span class="chip">Detail-Oriented</span>
+            <span class="chip">Proactive</span>
+            <span class="chip">Remote Expert</span>
+            <span class="chip">CRM Specialist</span>
+            <span class="chip">Tech-Savvy</span>
+            <span class="chip">Adaptable</span>
+          </div>
+        </div>
+
+        <div class="about__card glass-card" data-aos="fade-left" data-aos-delay="200">
+          <div class="about__avatar" aria-hidden="true">
+            <div class="avatar-ring"></div>
+            <div class="avatar-initials">PN</div>
+          </div>
+          <ul class="about__info-list" role="list">
+            <li>
+              <span class="info-label">Name</span>
+              <span class="info-value">Paulos Nigussie</span>
+            </li>
+            <li>
+              <span class="info-label">Role</span>
+              <span class="info-value">Virtual Assistant & Admin Specialist</span>
+            </li>
+            <li>
+              <span class="info-label">Email</span>
+              <span class="info-value">pablonigussie1@gmail.com</span>
+            </li>
+            <li>
+              <span class="info-label">Education</span>
+              <span class="info-value">B.Sc Marketing — Unity University</span>
+            </li>
+            <li>
+              <span class="info-label">Status</span>
+              <span class="info-value status-open"><span class="badge-dot"></span>Open to Work</span>
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn--primary btn--full">Let's Connect</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SKILLS
+  ══════════════════════════════════ -->
+  <section class="section skills" id="skills" aria-labelledby="skills-heading">
+    <div class="container">
+      <div class="section__label" data-aos="fade-right">02 — Skills</div>
+      <h2 class="section__title" id="skills-heading" data-aos="fade-up">Core Competencies</h2>
+      <p class="section__subtitle" data-aos="fade-up" data-aos-delay="100">
+        A curated toolkit refined through years of high-stakes administrative work.
+      </p>
+
+      <div class="skills__grid">
+        <div class="skills__bars" data-aos="fade-right" data-aos-delay="100">
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="150">
+            <div class="skill-header">
+              <span class="skill-name">Virtual Assistance & Admin Support</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-header">
+              <span class="skill-name">Email & Calendar Management</span>
+              <span class="skill-pct">93%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="93"></div></div>
+          </div>
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="250">
+            <div class="skill-header">
+              <span class="skill-name">CRM Management (HubSpot, Freshsales)</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="300">
+            <div class="skill-header">
+              <span class="skill-name">Customer Support & Client Relations</span>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+          </div>
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="350">
+            <div class="skill-header">
+              <span class="skill-name">Digital Marketing Campaigns</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item" data-aos="fade-up" data-aos-delay="400">
+            <div class="skill-header">
+              <span class="skill-name">Lead Generation & Sales Coordination</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+        </div>
+
+        <div class="skills__tools" data-aos="fade-left" data-aos-delay="200">
+          <h3 class="tools-title">Tools & Platforms</h3>
+          <div class="tool-badges">
+            <span class="tool-badge">Google Workspace</span>
+            <span class="tool-badge">Jira</span>
+            <span class="tool-badge">Notion</span>
+            <span class="tool-badge">Slack</span>
+            <span class="tool-badge">Buffer</span>
+            <span class="tool-badge">ClickUp</span>
+            <span class="tool-badge">Freshsales</span>
+            <span class="tool-badge">HubSpot</span>
+            <span class="tool-badge">Shopify</span>
+            <span class="tool-badge">Zendesk</span>
+            <span class="tool-badge">Meta Business Suite</span>
+            <span class="tool-badge">WordPress</span>
+            <span class="tool-badge">Airtable</span>
+          </div>
+
+          <div class="soft-skills-list">
+            <h3 class="tools-title" style="margin-top: 2rem;">Soft Skills</h3>
+            <ul role="list">
+              <li><span class="check-icon" aria-hidden="true">✓</span> Remote Team Collaboration</li>
+              <li><span class="check-icon" aria-hidden="true">✓</span> CRM & Lead Management</li>
+              <li><span class="check-icon" aria-hidden="true">✓</span> Multi-tasking Under Pressure</li>
+              <li><span class="check-icon" aria-hidden="true">✓</span> Cross-cultural Communication</li>
+              <li><span class="check-icon" aria-hidden="true">✓</span> Fast-paced Environment Adaptability</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SERVICES
+  ══════════════════════════════════ -->
+  <section class="section services" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section__label" data-aos="fade-right">03 — Services</div>
+      <h2 class="section__title" id="services-heading" data-aos="fade-up">What I Offer</h2>
+      <p class="section__subtitle" data-aos="fade-up" data-aos-delay="100">
+        Comprehensive administrative support tailored to elevate your operations.
+      </p>
+
+      <div class="services__grid">
+
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 3H8a2 2 0 0 0-2 2v2h12V5a2 2 0 0 0-2-2z"/></svg>
+          </div>
+          <h3>Virtual Assistance</h3>
+          <p>Comprehensive remote administrative support for U.S. and Canadian businesses — handling tasks so you can focus on growth.</p>
+          <div class="card-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="175">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg>
+          </div>
+          <h3>Calendar & Scheduling</h3>
+          <p>Managing complex appointment calendars, coordinating meetings across time zones, and scheduling follow-ups with zero conflicts.</p>
+          <div class="card-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>CRM Management</h3>
+          <p>Updating CRM records, qualifying leads, maintaining accurate sales pipelines in HubSpot, Freshsales, and Zendesk.</p>
+          <div class="card-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="325">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3>Email Management</h3>
+          <p>Handling inbox management, drafting professional correspondence, following up with clients, and keeping communications organized.</p>
+          <div class="card-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Digital Marketing</h3>
+          <p>Managing digital marketing campaigns, generating leads, and supporting client projects to improve online visibility and business growth.</p>
+          <div class="card-accent" aria-hidden="true"></div>
+        </div>
+
+        <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="475">
+          <div class="service-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Customer Support</h3>
+          <p>Providing professional front-line customer support — handling inquiries, resolving issues, and maintaining strong client relationships.</p>
+          <div class="card-accent" aria-hidden="true"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       HOW I WORK
+  ══════════════════════════════════ -->
+  <section class="section process" id="process" aria-labelledby="process-heading">
+    <div class="container">
+      <div class="section__label" data-aos="fade-right">04 — Process</div>
+      <h2 class="section__title" id="process-heading" data-aos="fade-up">How I Work</h2>
+      <p class="section__subtitle" data-aos="fade-up" data-aos-delay="100">
+        A clear, repeatable process that keeps projects on track and clients in the loop.
+      </p>
+
+      <div class="process__steps">
+
+        <div class="process__step glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="process__num">01</div>
+          <div class="process__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <h3 class="process__title">Discovery Call</h3>
+          <p class="process__desc">We kick off with a focused conversation to understand your business, pain points, tools, and exactly what you need handled.</p>
+        </div>
+
+        <div class="process__arrow" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+
+        <div class="process__step glass-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="process__num">02</div>
+          <div class="process__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          </div>
+          <h3 class="process__title">Custom Plan</h3>
+          <p class="process__desc">I create a tailored action plan — scoping tasks, setting up shared tools (Notion, ClickUp, Slack), and agreeing on communication rhythms.</p>
+        </div>
+
+        <div class="process__arrow" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+
+        <div class="process__step glass-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="process__num">03</div>
+          <div class="process__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3 class="process__title">Execution</h3>
+          <p class="process__desc">I take full ownership of assigned tasks — handling emails, calendars, CRM updates, follow-ups, and reports with speed and accuracy.</p>
+        </div>
+
+        <div class="process__arrow" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+
+        <div class="process__step glass-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="process__num">04</div>
+          <div class="process__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3 class="process__title">Reporting & Review</h3>
+          <p class="process__desc">Regular check-ins, clear status updates, and weekly summaries ensure you always know what's done, what's pending, and what's next.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       PORTFOLIO
+  ══════════════════════════════════ -->
+  <section class="section portfolio-section" id="portfolio" aria-labelledby="portfolio-heading">
+    <div class="container">
+      <div class="section__label" data-aos="fade-right">05 — Portfolio</div>
+      <h2 class="section__title" id="portfolio-heading" data-aos="fade-up">Work Samples</h2>
+      <p class="section__subtitle" data-aos="fade-up" data-aos-delay="100">
+        Real examples of the systems, templates, and processes I've built for clients.
+      </p>
+
+      <div class="portfolio__grid">
+
+        <div class="portfolio-card glass-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="portfolio-card__header">
+            <span class="portfolio-tag portfolio-tag--email">Email Management</span>
+            <div class="portfolio-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+          </div>
+          <h3 class="portfolio-card__title">Client Outreach Email Template</h3>
+          <p class="portfolio-card__desc">A professional cold outreach email sequence designed for a real estate client — personalized, conversion-focused, with 3 follow-up variants. Open rate improved by 34%.</p>
+          <div class="portfolio-card__meta">
+            <span class="meta-chip">Gmail</span>
+            <span class="meta-chip">HubSpot</span>
+            <span class="meta-chip">Personalization</span>
+          </div>
+          <a href="mailto:pablonigussie1@gmail.com?subject=Work Sample Request: Email Template" class="portfolio-card__link">
+            Request Sample
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="portfolio-card glass-card" data-aos="fade-up" data-aos-delay="175">
+          <div class="portfolio-card__header">
+            <span class="portfolio-tag portfolio-tag--sop">SOP Document</span>
+            <div class="portfolio-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            </div>
+          </div>
+          <h3 class="portfolio-card__title">Client Onboarding SOP</h3>
+          <p class="portfolio-card__desc">A step-by-step Standard Operating Procedure for onboarding new clients at Fynz IQ — covering intake forms, CRM setup, first meeting scheduling, and document collection.</p>
+          <div class="portfolio-card__meta">
+            <span class="meta-chip">Notion</span>
+            <span class="meta-chip">ClickUp</span>
+            <span class="meta-chip">Process Design</span>
+          </div>
+          <a href="mailto:pablonigussie1@gmail.com?subject=Work Sample Request: Onboarding SOP" class="portfolio-card__link">
+            Request Sample
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="portfolio-card glass-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="portfolio-card__header">
+            <span class="portfolio-tag portfolio-tag--crm">CRM Management</span>
+            <div class="portfolio-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+          </div>
+          <h3 class="portfolio-card__title">CRM Lead Pipeline Setup</h3>
+          <p class="portfolio-card__desc">Built and maintained a structured lead pipeline for a real estate sales team in Freshsales — including custom stages, automated follow-up reminders, and a weekly pipeline summary report.</p>
+          <div class="portfolio-card__meta">
+            <span class="meta-chip">Freshsales</span>
+            <span class="meta-chip">HubSpot</span>
+            <span class="meta-chip">Automation</span>
+          </div>
+          <a href="mailto:pablonigussie1@gmail.com?subject=Work Sample Request: CRM Pipeline" class="portfolio-card__link">
+            Request Sample
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="portfolio-card glass-card" data-aos="fade-up" data-aos-delay="325">
+          <div class="portfolio-card__header">
+            <span class="portfolio-tag portfolio-tag--marketing">Digital Marketing</span>
+            <div class="portfolio-card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+          </div>
+          <h3 class="portfolio-card__title">Social Media Campaign Report</h3>
+          <p class="portfolio-card__desc">A monthly digital marketing performance report for Rendo Creatives — tracking engagement metrics, lead generation results, ad spend ROI, and actionable recommendations.</p>
+          <div class="portfolio-card__meta">
+            <span class="meta-chip">Meta Business Suite</span>
+            <span class="meta-chip">Buffer</span>
+            <span class="meta-chip">Analytics</span>
+          </div>
+          <a href="mailto:pablonigussie1@gmail.com?subject=Work Sample Request: Marketing Report" class="portfolio-card__link">
+            Request Sample
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       EXPERIENCE
+  ══════════════════════════════════ -->
+  <section class="section experience" id="experience" aria-labelledby="exp-heading">
+    <div class="container">
+      <div class="section__label" data-aos="fade-right">06 — Experience</div>
+      <h2 class="section__title" id="exp-heading" data-aos="fade-up">Career Timeline</h2>
+
+      <div class="timeline">
+
+        <div class="timeline__item" data-aos="fade-up" data-aos-delay="100">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__content glass-card">
+            <div class="timeline__meta">
+              <span class="timeline__date">2024 — Present</span>
+              <span class="timeline__badge">Current</span>
+            </div>
+            <h3 class="timeline__role">Customer Support Agent & Project Coordinator</h3>
+            <p class="timeline__company">Fynz IQ (Canada)</p>
+            <p class="timeline__desc">
+              Support clients of a Canadian tax filing company by handling inquiries, scheduling
+              appointments, and managing follow-ups. Coordinate projects and help keep teams aligned
+              to meet deadlines and deliver quality service.
+            </p>
+            <div class="timeline__tags">
+              <span>Customer Support</span>
+              <span>Project Coordination</span>
+              <span>Appointment Scheduling</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item" data-aos="fade-up" data-aos-delay="200">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__content glass-card">
+            <div class="timeline__meta">
+              <span class="timeline__date">2022 — 2024</span>
+              <span class="timeline__badge timeline__badge--secondary">2 yrs</span>
+            </div>
+            <h3 class="timeline__role">Real Estate Sales Representative</h3>
+            <p class="timeline__company">U.S. Outsourcing Company (Real Estate Client)</p>
+            <p class="timeline__desc">
+              Conducted outbound calls to property owners, qualified leads, updated CRM records,
+              and scheduled appointments for the sales team. Consistently followed up with prospects
+              and maintained accurate sales pipeline information.
+            </p>
+            <div class="timeline__tags">
+              <span>Lead Generation</span>
+              <span>CRM Management</span>
+              <span>Sales Pipeline</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item" data-aos="fade-up" data-aos-delay="300">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__content glass-card">
+            <div class="timeline__meta">
+              <span class="timeline__date">2020 — 2023</span>
+              <span class="timeline__badge timeline__badge--secondary">3 yrs</span>
+            </div>
+            <h3 class="timeline__role">Digital Marketing Specialist</h3>
+            <p class="timeline__company">Rendo Creatives Tech Solutions</p>
+            <p class="timeline__desc">
+              Managed digital marketing campaigns, generated leads, and supported client projects.
+              Worked closely with clients and internal teams to improve online visibility,
+              engagement, and business growth.
+            </p>
+            <div class="timeline__tags">
+              <span>Digital Marketing</span>
+              <span>Lead Generation</span>
+              <span>Client Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item" data-aos="fade-up" data-aos-delay="400">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__content glass-card">
+            <div class="timeline__meta">
+              <span class="timeline__date">2023 — 2024</span>
+              <span class="timeline__badge timeline__badge--secondary">Certification</span>
+            </div>
+            <h3 class="timeline__role">Virtual Assistance Programme</h3>
+            <p class="timeline__company">ALX ehub</p>
+            <p class="timeline__desc">
+              Completed professional training in administrative support, client communication,
+              calendar management, email management, productivity systems, and remote collaboration.
+            </p>
+            <div class="timeline__tags">
+              <span>Virtual Assistance</span>
+              <span>Remote Collaboration</span>
+              <span>Productivity Systems</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item" data-aos="fade-up" data-aos-delay="500">
+          <div class="timeline__dot" aria-hidden="true"></div>
+          <div class="timeline__content glass-card">
+            <div class="timeline__meta">
+              <span class="timeline__date">2019 — 2023</span>
+              <span class="timeline__badge timeline__badge--secondary">Education</span>
+            </div>
+            <h3 class="timeline__role">Bachelor of Marketing Management</h3>
+            <p class="timeline__company">Unity University</p>
+            <p class="timeline__desc">
+              Studied marketing strategy, business communication, consumer behavior, project
+              management, and digital marketing principles — building a strong foundation in
+              business and communication skills for modern administrative roles.
+            </p>
+            <div class="timeline__tags">
+              <span>Marketing Strategy</span>
+              <span>Business Communication</span>
+              <span>Project Management</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       CONTACT
+  ══════════════════════════════════ -->
+  <section class="section contact" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section__label" data-aos="fade-right">07 — Contact</div>
+      <h2 class="section__title" id="contact-heading" data-aos="fade-up">Let's Connect</h2>
+      <p class="section__subtitle" data-aos="fade-up" data-aos-delay="100">
+        Ready to bring precision and professionalism to your team? Let's talk.
+      </p>
+
+      <div class="contact__grid">
+        <div class="contact__info" data-aos="fade-right" data-aos-delay="100">
+          <div class="contact-item glass-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:pablonigussie1@gmail.com" class="contact-value">pablonigussie1@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item glass-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-value">View Profile</a>
+            </div>
+          </div>
+          <div class="contact-item glass-card">
+            <div class="contact-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Remote — Ethiopia</span>
+            </div>
+          </div>
+
+          <div class="social-links" data-aos="fade-up" data-aos-delay="200">
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn profile">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="mailto:pablonigussie1@gmail.com" class="social-btn" aria-label="Send email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Email Me
+            </a>
+          </div>
+        </div>
+
+        <form class="contact__form glass-card" id="contactForm" novalidate data-aos="fade-left" data-aos-delay="100" aria-label="Contact form">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" autocomplete="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@company.com" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Job Opportunity / Project Inquiry" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span id="btnText">Send Message</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9l20-7z"/></svg>
+          </button>
+          <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__logo">
+        <span class="logo-bracket">[</span>PN<span class="logo-bracket">]</span>
+      </div>
+      <p class="footer__copy">
+        &copy; 2026 Paulos Nigussie · Virtual Assistant & Admin Specialist · Designed with precision.
+      </p>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- ══ SCRIPTS ══ -->
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <!-- Typed.js -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Main JS -->
+  <script src="script.js"></script>
+</body>
+</html>
