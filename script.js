@@ -281,37 +281,6 @@ AOS.init({
     delay: 0.2,
   });
 
-  // Service cards stagger on scroll
-  gsap.utils.toArray('.service-card').forEach((card, i) => {
-    gsap.from(card, {
-      scrollTrigger: {
-        trigger: card,
-        start: 'top 88%',
-        toggleActions: 'play none none none',
-      },
-      opacity: 0,
-      y: 40,
-      duration: 0.7,
-      delay: i * 0.07,
-      ease: 'power2.out',
-    });
-  });
-
-  // Timeline items
-  gsap.utils.toArray('.timeline__item').forEach((item, i) => {
-    gsap.from(item, {
-      scrollTrigger: {
-        trigger: item,
-        start: 'top 85%',
-        toggleActions: 'play none none none',
-      },
-      opacity: 0,
-      x: -30,
-      duration: 0.8,
-      delay: i * 0.1,
-      ease: 'power2.out',
-    });
-  });
 
   // Orb parallax
   gsap.to('.orb--1', {
